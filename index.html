@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>3D Crossy Road Game</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="chicken.css" />
+</head>
+
+<body>
+
+  <!-- Game Canvas -->
+  <canvas class="game"></canvas>
+
+  <!-- Controls -->
+  <div id="controls">
+    <div>
+      <button id="forward">▲</button>
+      <button id="left">◀</button>
+      <button id="backward">▼</button>
+      <button id="right">▶</button>
+    </div>
+  </div>
+
+  <!-- Score -->
+  <div id="score">0</div>
+
+  <!-- Game Over Screen -->
+  <div id="result-container">
+    <div id="result">
+      <h1>Game Over</h1>
+      <p>Your score: <span id="final-score"></span></p>
+      <button id="retry">Retry</button>
+    </div>
+  </div>
+
+  <!-- Link JavaScript (MODULE is REQUIRED) -->
+  <script type="module" src="chicken.js"></script>
+
+</body>
+</html>
